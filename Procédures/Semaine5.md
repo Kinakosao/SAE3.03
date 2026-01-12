@@ -8,7 +8,7 @@ subtitle: "Déploiement sur 4 VMs avec reverse proxy et base de données externa
 
 # Contexte et objectifs
 
-Cette semaine, nous procédons à une refonte majeure de l'architecture pour la faire évoluer vers un modèle distribué, plus robuste et sécurisé. L'objectif est de **séparer chaque service sur sa propre machine virtuelle (VM)**, conformément aux bonnes pratiques de production.
+Cette semaine, nous procédons à une refonte majeure de l'architecture pour la faire évoluer vers un modèle distribué, plus robuste et sécurisé. L'objectif est de **séparer chaque service sur sa propre machine virtuelle**, conformément aux bonnes pratiques de production.
 
 Cette migration est motivée par les limites de notre architecture précédente (mono-VM), notamment en termes de sécurité (pas d'isolation), de maintenance et de scalabilité.
 

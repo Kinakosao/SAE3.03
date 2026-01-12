@@ -16,31 +16,30 @@ Le projet déploie une architecture distribuée sur 3 machines virtuelles :
 
 - **VM matrix** (10.42.xx.1) : Serveur Synapse
 - **VM db** (10.42.xx.2) : Base de données PostgreSQL
-- **VM web** (10.42.xx.3) : Client Element Web + nginx (reverse proxy)
+- **VM element** (10.42.xx.3) : Client Element Web + nginx (reverse proxy)
 
 ## Procédures
 
-- [Semaine 1 - Mise en place](Procédures/Semaine1-Miseenplace.md)
-- [Semaine 2 - Configuration PostgreSQL](Procédures/Semaine2-ConfigurationPostgreSQL.md)
-- [Semaine 3 - Installation de Synapse](Procédures/Semaine3-InstallationdeSynapse.md)
-- [Semaine 4 - Déploiement d'Element](Procédures/Semaine4-Deploiementd'Element.md)
-- [Semaine 5 - Architecture finale](Procédures/Semaine5-Architecturefinale.md   )
+- [Semaine 1 - Mise en place](Procédures/Semaine1.md)
+- [Semaine 2 - Configuration PostgreSQL](Procédures/Semaine2.md)
+- [Semaine 3 - Installation de Synapse](Procédures/Semaine3.md)
+- [Semaine 4 - Déploiement d'Element](Procédures/Semaine4.md)
+- [Semaine 5 - Architecture finale](Procédures/Semaine5.md   )
 
 ## Technologies utilisées
 
 - **Virtualisation** : VirtualBox via `vmiut`
-- **Système d'exploitation** : Debian 12 (Bookworm)
-- **Base de données** : PostgreSQL 15
-- **Serveur Matrix** : Synapse
+- **Système d'exploitation** : Debian 12 - Bookworm
+- **Base de données** : PostgreSQL
+- **Serveur Matrix** : Implémentation Synapse
 - **Client Web** : Element Web
 - **Serveur Web** : nginx
-- **Protocole** : SSH, HTTP
 
 ## Notes
 
 Toutes les procédures sont rédigées en Markdown (Pandoc's Markdown) et peuvent être converties en PDF via :
 
 ```bash
-pandoc "Procédures/Semaine X - Titre.md" -o semaine_X.pdf
+pandoc "Procédures/SemaineX.md" -o semaineX.pdf
 ```
    

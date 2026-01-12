@@ -305,4 +305,4 @@ Les logs de Nginx (`/var/log/nginx/access.log`) montrent bien les requêtes `/` 
 
 Cette semaine, nous avons mis en place une architecture web robuste et standard. Le reverse proxy Nginx est une brique essentielle qui nous servira de base pour les futures évolutions, notamment l'ajout du chiffrement TLS (HTTPS).
 
-Nous avons maintenant toutes les clés en main pour réaliser l'architecture finale : [Semaine 5 - Architecture finale](Semaine5-Architecturefinale.md)
+Nous avons maintenant toutes les clés en main pour réaliser l'architecture finale : [Semaine 5 - Architecture finale](Semaine5.md)
