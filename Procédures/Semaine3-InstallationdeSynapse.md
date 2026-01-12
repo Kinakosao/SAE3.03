@@ -353,4 +353,4 @@ Puis accès à `http://localhost:8008` dans le navigateur.
 
 ---
 
-Le serveur Matrix est maintenant opérationnel et prêt pour le déploiement d'Element Web. : [Semaine 4 - Déploiement d'Element](Procédures/Semaine 4 - Deploiement d'Element.md)
+Le serveur Matrix est maintenant opérationnel et prêt pour le déploiement d'Element Web. : [Semaine 4 - Déploiement d'Element](Semaine4-Deploiementd'Element.md)

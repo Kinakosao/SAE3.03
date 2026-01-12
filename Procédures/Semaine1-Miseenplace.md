@@ -400,4 +400,4 @@ root@matrix# exit
 
 ---
 
-L'environnement de travail est maintenant prêt pour la suite du projet : [Semaine 2 - Configuration de PostgreSQL](Procédures/Semaine 2 - Configuration PostgreSQL.md)
+L'environnement de travail est maintenant prêt pour la suite du projet : [Semaine 2 - Configuration de PostgreSQL](Semaine2-ConfigurationPostgreSQL.md)

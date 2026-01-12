@@ -20,11 +20,11 @@ Le projet déploie une architecture distribuée sur 3 machines virtuelles :
 
 ## Procédures
 
-- [Semaine 1 - Mise en place](Procédures/Semaine%201%20-%20Mise%20en%20place.md)
-- [Semaine 2 - Configuration PostgreSQL](Procédures/Semaine%202%20-%20Configuration%20PostgreSQL.md)
-- [Semaine 3 - Installation de Synapse](Procédures/Semaine%203%20-%20Installation%20de%20Synapse.md)
-- [Semaine 4 - Déploiement d'Element](Procédures/Semaine%204%20-%20Deploiement%20d'Element.md)
-- [Semaine 5 - Architecture finale](Procédures/Semaine%205%20-%20Architecture%20finale.md)
+- [Semaine 1 - Mise en place](Procédures/Semaine1-Miseenplace.md)
+- [Semaine 2 - Configuration PostgreSQL](Procédures/Semaine2-ConfigurationPostgreSQL.md)
+- [Semaine 3 - Installation de Synapse](Procédures/Semaine3-InstallationdeSynapse.md)
+- [Semaine 4 - Déploiement d'Element](Procédures/Semaine4-Deploiementd'Element.md)
+- [Semaine 5 - Architecture finale](Procédures/Semaine5-Architecturefinale.md   )
 
 ## Technologies utilisées
 
