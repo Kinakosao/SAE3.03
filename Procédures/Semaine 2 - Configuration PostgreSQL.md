@@ -284,4 +284,4 @@ user@matrix$ sudo -u postgres createuser matrix
 
 ---
 
-La machine virtuelle est maintenant prête pour l'installation de Synapse : [Semaine 3 - Installation de Synapse](Procédures/Semaine%3%-%Installation%de%Synapse.md)
+La machine virtuelle est maintenant prête pour l'installation de Synapse : [Semaine 3 - Installation de Synapse](Procédures/Semaine 3 - Installation de Synapse.md)
